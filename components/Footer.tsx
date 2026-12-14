@@ -1,0 +1,2 @@
+import {siteConfig} from '../lib/site-config';
+export default function Footer(){return <footer className="border-t border-slate-200 bg-white"><div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-3 px-5 py-8 text-sm text-slate-600"><span>{siteConfig.name}</span><span>Site em desenvolvimento · Conteúdo preliminar</span></div></footer>}
