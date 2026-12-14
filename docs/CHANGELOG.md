@@ -4,4 +4,6 @@
 
 - Regras do projeto e documentação inicial.
 - Configuração para exportação estática.
-- Interface e validações ainda pendentes.
+- Interface inicial implementada.
+- Retrato profissional aprovado integrado à Home e à seção Sobre.
+- Validações de build e publicação ainda pendentes.
