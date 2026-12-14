@@ -1,0 +1,2 @@
+import {siteConfig} from '../lib/site-config';
+export default function Contact(){return <section id="contato" className="mx-auto max-w-6xl px-5 py-16"><div className="rounded-3xl bg-slate-900 px-7 py-12 text-center text-white"><h2 className="text-3xl font-bold">Vamos conversar?</h2><p className="mt-4 text-slate-300">Os canais oficiais de atendimento serão divulgados em breve.</p>{siteConfig.email && <a className="mt-5 inline-block underline" href={'mailto:'+siteConfig.email}>Enviar e-mail</a>}</div></section>}
