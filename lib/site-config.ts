@@ -1,0 +1,1 @@
+export const siteConfig = { name: 'Lilian Contabilidade Digital', slogan: 'Simplificando números. Transformando negócios.', professionalName: null, crc: null, phone: null, whatsapp: null, email: null, address: null, domain: null, socialLinks: [], services: [] } as const;
